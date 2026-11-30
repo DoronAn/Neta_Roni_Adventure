@@ -4,6 +4,8 @@
 const GALLERY = {
   0: "gallery/0.jpg",    // נטע, 2026-11-23
   1: "gallery/1.jpg",    // רוני, 2026-11-23; re-made from the code 2026-11-25 (the rooster crest upright)
+  2: "gallery/2.jpg",    // נדב, 2026-11-30 (as sent)
+  3: "gallery/3.jpg",    // אדר, 2026-11-30 (as sent)
   4: "gallery/4.jpg",    // עלמה, 2026-11-23 ("עלמה ילדת הירח": renamed by Doron, re-made from the code); re-made from the code 2026-11-25 (the rooster crest upright)
   5: "gallery/5.jpg",    // לביא, 2026-11-23; re-made from the code 2026-11-25 (the rooster crest upright)
   6: "gallery/6.jpg",    // עומר, 2026-11-26 (as sent; the crest already upright)
