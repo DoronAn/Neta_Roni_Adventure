@@ -30,7 +30,7 @@ const mean = sum / N;
 if (mean < 16 || mean > 17) fail.push(`strength: average ${mean.toFixed(2)}, not between 16 and 17`);
 if (twenties / N < 0.13 || twenties / N > 0.2) fail.push(`strength: 20 came ${(twenties / N * 100).toFixed(1)}% of the time`);
 
-const ALLOWED = new Set(["קובייה", "להטיל", "מטילים", "על", "כוח", "הטל", "צריך", "להפעיל", "בדפדפן"]);
+const ALLOWED = new Set(["קובייה", "מגלגלים", "גלגול", "על", "איזה", "כוח", "מטילים", "צריך", "להפעיל", "בדפדפן"]);
 for (const f of ["dice.html", "dice.js"]) {
   for (const w of fs.readFileSync(path.join(root, f), "utf8").match(/[א-ת]+/g) || [])
     if (!ALLOWED.has(w)) fail.push(`${f}: "${w}" isn't on the dice page's word list`);
