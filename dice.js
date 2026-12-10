@@ -18,6 +18,11 @@ const Dice = (() => {
 })();
 
 if (typeof document !== "undefined") {
+  // dice.html?teal: the teal version (the hero page's colours for Neta's team: teal leads, orange frames).
+  if (new URLSearchParams(location.search).has("teal")) {
+    document.body.classList.add("team-neta");
+    document.querySelector('meta[name="theme-color"]').content = "#1c7778";
+  }
   const ORDER = ["str", "dex", "con", "int", "wis", "cha"];
   const ROLL_MS = 1100;
   const $ = (s) => document.querySelector(s);
